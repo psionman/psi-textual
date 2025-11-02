@@ -1,0 +1,7 @@
+# Textual
+
+## Basic Application
+
+```bash
+uv add textual && uv add textual-dev
+```
